@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="es">
 <head>
@@ -103,21 +104,56 @@
   menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
   nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
   document.getElementById('year').textContent=new Date().getFullYear();
-  // Galería administrable desde /admin: si el contenido existe, se actualiza automáticamente.
-  fetch('/content/galeria.json').then(r=>r.ok?r.json():Promise.reject()).then(data=>{
-    const grid=document.getElementById('galleryGrid');
-    if(!grid || !Array.isArray(data.items)) return;
-    grid.innerHTML='';
-    data.items.forEach(item=>{
-      const card=document.createElement('article'); card.className='gallery-card';
-      const img=document.createElement('img'); img.src=item.image; img.alt=item.alt||item.title||'Trabajo realizado por JP Cerrajeros';
-      const caption=document.createElement('div'); caption.className='gallery-caption';
-      const title=document.createElement('h3'); title.textContent=item.title||'Trabajo realizado';
-      const desc=document.createElement('p'); desc.textContent=item.description||'';
-      caption.append(title,desc); card.append(img,caption); grid.append(card);
-    });
-  }).catch(()=>{});
-  document.getElementById('quoteForm').addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('name').value.trim(),service=document.getElementById('service').value,location=document.getElementById('location').value.trim(),message=document.getElementById('message').value.trim();const text=`Hola, soy ${name}. Quiero solicitar un presupuesto.\nServicio: ${service}\nLocalidad: ${location||'No indicada'}\nTrabajo: ${message}\n\nGracias.`;window.open('https://wa.me/34696257270?text='+encodeURIComponent(text),'_blank','noopener');});
+
+  // GALERÍA: carga los trabajos publicados desde el administrador.
+  fetch('./content/galeria.json')
+    .then(response => {
+      if (!response.ok) throw new Error('No se pudo cargar la galería');
+      return response.json();
+    })
+    .then(data => {
+      const grid = document.getElementById('galleryGrid');
+      if (!grid || !Array.isArray(data.items)) return;
+
+      grid.innerHTML = '';
+
+      data.items.forEach(item => {
+        const card = document.createElement('article');
+        card.className = 'gallery-card';
+
+        const img = document.createElement('img');
+        const imagePath = item.image || '';
+        img.src = imagePath.startsWith('/')
+          ? '.' + imagePath
+          : imagePath;
+        img.alt = item.alt || item.title || 'Trabajo realizado por JP Cerrajeros';
+        img.loading = 'lazy';
+
+        const caption = document.createElement('div');
+        caption.className = 'gallery-caption';
+
+        const title = document.createElement('h3');
+        title.textContent = item.title || 'Trabajo realizado';
+
+        const desc = document.createElement('p');
+        desc.textContent = item.description || '';
+
+        caption.append(title, desc);
+        card.append(img, caption);
+        grid.append(card);
+      });
+    })
+    .catch(error => console.error('Error en la galería:', error));
+
+  document.getElementById('quoteForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const name=document.getElementById('name').value.trim();
+    const service=document.getElementById('service').value;
+    const location=document.getElementById('location').value.trim();
+    const message=document.getElementById('message').value.trim();
+    const text=`Hola, soy ${name}. Quiero solicitar un presupuesto.\nServicio: ${service}\nLocalidad: ${location||'No indicada'}\nTrabajo: ${message}\n\nGracias.`;
+    window.open('https://wa.me/34696257270?text='+encodeURIComponent(text),'_blank','noopener');
+  });
 </script>
 </body>
 </html>
