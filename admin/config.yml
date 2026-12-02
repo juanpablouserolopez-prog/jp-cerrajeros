@@ -1,13 +1,14 @@
+
 backend:
-  name: git-gateway
-  branch: main
+  name: turbo-github
+  turbo_site_id: 5af36acc-299f-426a-98bc-46ed3f6ce8a5
 
 media_folder: "assets/trabajos"
 public_folder: "/assets/trabajos"
 
 locale: "es"
-site_url: "https://TU-WEB.netlify.app"
-display_url: "https://TU-WEB.netlify.app"
+site_url: "https://juanpablouserolopez-prog.github.io/jp-cerrajeros/"
+display_url: "https://juanpablouserolopez-prog.github.io/jp-cerrajeros/"
 
 collections:
   - name: "galeria"
