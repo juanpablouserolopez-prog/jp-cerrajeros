@@ -1,0 +1,14 @@
+JP CERRAJEROS - PROYECTO WEB
+
+Para previsualizar la web:
+1. Descomprime la carpeta ZIP.
+2. Abre index.html con Chrome, Edge, Firefox o Safari.
+3. Mantén la carpeta assets junto a index.html; contiene el logotipo.
+
+La web incluye enlaces directos de llamada y WhatsApp y un formulario que prepara el mensaje en WhatsApp. No guarda datos en un servidor.
+
+Antes de publicarla:
+- Revisar textos y confirmar el alcance real de la atención 24 h.
+- Añadir fotografías propias de trabajos (cuando estén disponibles).
+- Incorporar aviso legal, política de privacidad y cookies según corresponda.
+- Configurar dominio y alojamiento solo cuando se decida publicar.

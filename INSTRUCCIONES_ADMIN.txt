@@ -1,0 +1,14 @@
+JP CERRAJEROS — PANEL DE ADMINISTRACIÓN
+
+La web incluye un panel preparado en /admin para gestionar la galería sin editar código.
+
+IMPORTANTE: el panel funcionará cuando la web esté publicada en Netlify y conectada a un repositorio GitHub. Todavía no está publicada ni se han configurado cuentas.
+
+Una vez configurado:
+1. Entra en https://TU-WEB.netlify.app/admin/
+2. Inicia sesión con el correo autorizado.
+3. Abre “Galería de trabajos”.
+4. Añade o elimina trabajos, sube la foto y escribe título y descripción.
+5. Pulsa “Guardar” y después “Publicar”.
+
+La primera vez hay que conectar GitHub con Netlify, activar Identity y Git Gateway, e invitar tu correo como usuario. El archivo admin/config.yml contiene un dominio provisional que habrá que sustituir por el dominio Netlify definitivo.
