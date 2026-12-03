@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="es">
 <head>
@@ -9,30 +10,499 @@
   <meta property="og:image" content="assets/logo-jp-cerrajeros.webp">
   <meta name="description" content="JP Cerrajeros. Cerrajería, trabajos de hierro y aluminio, puertas y automatismos en Archena y toda la Región de Murcia. Solicita presupuesto por teléfono o WhatsApp.">
   <title>JP Cerrajeros | Hierro, aluminio y automatismos en Murcia</title>
+
   <style>
-    :root{--bg:#101010;--panel:#181818;--panel2:#202020;--gold:#c9a45c;--gold2:#e5c987;--white:#f5f2eb;--muted:#b7b1a5;--line:rgba(201,164,92,.23);--max:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.eyebrow{color:var(--gold2);text-transform:uppercase;letter-spacing:.2em;font-size:.73rem;font-weight:800}.gold{color:var(--gold2)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border-radius:4px;font-weight:800;letter-spacing:.02em;transition:.2s;border:1px solid var(--gold);cursor:pointer}.btn-primary{background:var(--gold);color:#17130c}.btn-primary:hover{background:var(--gold2);transform:translateY(-2px)}.btn-outline{color:var(--gold2);background:transparent}.btn-outline:hover{background:rgba(201,164,92,.1)}
-    header{position:sticky;top:0;z-index:20;background:rgba(16,16,16,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.06em}.brand-mark{display:none}.brand small{display:block;color:var(--muted);font-size:.58rem;letter-spacing:.2em;font-weight:700;margin-top:-3px}.links{display:flex;gap:25px;color:#ddd6c9;font-size:.88rem}.links a:hover{color:var(--gold2)}.nav-cta{white-space:nowrap}.menu{display:none;background:none;border:1px solid var(--line);color:var(--white);padding:9px 12px;border-radius:4px}
-    .hero{position:relative;overflow:hidden;min-height:650px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 78% 45%,rgba(201,164,92,.17),transparent 34%),linear-gradient(115deg,#101010 0%,#141414 55%,#1d1a14 100%)}.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 42px,rgba(255,255,255,.018) 43px 44px);mask-image:linear-gradient(90deg,transparent,black)}.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;padding:86px 0}.hero h1{font-size:clamp(2.7rem,6vw,5.5rem);line-height:.99;letter-spacing:-.055em;margin:18px 0 22px;max-width:720px}.hero p{font-size:1.08rem;color:#c9c2b6;max-width:560px;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.hero-note{margin-top:24px;color:var(--muted);font-size:.82rem}.hero-art{min-height:420px;position:relative;display:grid;place-items:center}.hero-logo{display:block;width:min(100%,500px);height:auto;object-fit:contain;filter:drop-shadow(0 24px 35px rgba(0,0,0,.48));border:1px solid rgba(201,164,92,.22);border-radius:3px}.art-label{position:absolute;bottom:10px;right:4%;border-left:2px solid var(--gold);padding-left:14px;color:#d9cfbb;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;background:rgba(16,16,16,.78);padding-top:7px;padding-bottom:7px}
-    section{padding:90px 0}.section-head{max-width:700px;margin-bottom:42px}.section-head h2{font-size:clamp(2rem,4vw,3.35rem);line-height:1.05;letter-spacing:-.04em;margin:12px 0}.section-head p{color:var(--muted);margin:0}.services{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.service{background:linear-gradient(145deg,#1d1d1d,#141414);border:1px solid var(--line);padding:26px 22px;min-height:250px;transition:.2s}.service:hover{transform:translateY(-5px);border-color:var(--gold)}.service-icon{width:48px;height:48px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold2);font-size:1.35rem;margin-bottom:25px}.service h3{margin:0 0 9px;font-size:1.15rem}.service p{color:var(--muted);font-size:.9rem;margin:0}.service a{display:inline-block;margin-top:18px;color:var(--gold2);font-size:.82rem;font-weight:800}
-    .about{background:#151515;border-block:1px solid var(--line)}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}.about-photo-wrap{min-height:390px;border:1px solid var(--line);background:#111;position:relative;overflow:hidden}.about-photo{display:block;width:100%;height:430px;object-fit:cover;object-position:center}.about-copy h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;margin:12px 0 20px;letter-spacing:-.04em}.about-copy p{color:var(--muted)}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:25px 0}.tick{color:#e8e1d4;font-size:.9rem}.tick:before{content:"✓";color:var(--gold2);font-weight:900;margin-right:10px}
-    .emergency{background:linear-gradient(120deg,#211b10,#151515 65%);border-block:1px solid var(--line)}.emergency-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}.emergency h2{font-size:clamp(2rem,4vw,3.4rem);line-height:1.04;margin:12px 0}.emergency p{color:var(--muted);max-width:650px}.emergency-card{border:1px solid var(--gold);padding:28px;background:#111;text-align:center}.emergency-card strong{display:block;font-size:clamp(1.7rem,3vw,2.4rem);color:var(--gold2);margin:8px 0}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.gallery-card{background:#181818;border:1px solid var(--line);overflow:hidden}.gallery-card img{display:block;width:100%;height:260px;object-fit:cover}.gallery-caption{padding:18px}.gallery-caption h3{margin:0 0 5px}.gallery-caption p{color:var(--muted);font-size:.88rem;margin:0}.process{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{border-top:1px solid var(--gold);padding:20px 4px}.step b{font-size:2rem;color:var(--gold);letter-spacing:-.06em}.step h3{margin:8px 0}.step p{color:var(--muted);font-size:.9rem;margin:0}
-    .cta-band{background:linear-gradient(110deg,#c9a45c,#e2c47f);color:#17130c;padding:54px 0}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}.cta-inner h2{font-size:clamp(1.8rem,3.5vw,2.8rem);line-height:1.05;margin:0 0 8px;letter-spacing:-.04em}.cta-inner p{margin:0;color:#3e3320}.cta-band .btn{border-color:#17130c;background:#17130c;color:#f5e5bd}.cta-band .btn:hover{background:#302515}
-    .contact{background:#151515;border-top:1px solid var(--line)}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px}.contact-info h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;margin:12px 0 18px}.contact-info p{color:var(--muted)}.contact-item{padding:17px 0;border-bottom:1px solid var(--line)}.contact-item small{display:block;color:var(--gold2);text-transform:uppercase;letter-spacing:.14em;font-size:.68rem;font-weight:800}.contact-item a,.contact-item span{font-size:1.05rem;font-weight:700}.form{background:#1d1d1d;border:1px solid var(--line);padding:28px}.form h3{margin:0 0 6px;font-size:1.4rem}.form>p{margin:0 0 22px;color:var(--muted);font-size:.9rem}.field{margin-bottom:15px}.field label{display:block;font-size:.78rem;color:#d7cdbb;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;background:#111;border:1px solid #494237;color:var(--white);padding:13px 12px;border-radius:3px;font:inherit}.field textarea{min-height:105px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{outline:1px solid var(--gold)}.form .btn{width:100%}.privacy{font-size:.72rem!important;color:#9e978a!important;margin:12px 0 0!important}
-    footer{padding:30px 0;color:#a8a092;font-size:.8rem}footer .foot{display:flex;justify-content:space-between;gap:20px;align-items:center}footer strong{color:var(--gold2);letter-spacing:.08em}.wa-float{position:fixed;right:22px;bottom:22px;z-index:30;background:#c9a45c;color:#17130c;border-radius:50px;padding:13px 18px;font-weight:900;box-shadow:0 8px 30px #0008;border:1px solid #f0d99e}.wa-float:hover{transform:translateY(-3px)}
-    @media(max-width:900px){.links{display:none;position:absolute;top:78px;left:0;right:0;background:#141414;padding:22px;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero-grid,.about-grid,.contact-grid,.emergency-grid{grid-template-columns:1fr}.hero{min-height:auto}.hero-grid{padding:75px 0 50px;gap:15px}.hero-art{min-height:260px}.hero-logo{width:min(100%,430px)}.art-label{bottom:0}.services{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}.about-photo-wrap{min-height:270px}.about-photo{height:350px}.contact-grid{gap:35px}}
-    @media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 30px))}.nav{height:68px}.links{top:68px}.brand-mark{width:38px;height:38px}.brand{font-size:.9rem}.hero h1{font-size:3.05rem}.hero p{font-size:1rem}.hero-grid{padding:65px 0 35px}.hero-art{min-height:220px}.hero-logo{width:100%}.services{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.gallery-card img{height:230px}.service{min-height:0}.section-head{margin-bottom:28px}section{padding:65px 0}.ticks{grid-template-columns:1fr}.process{grid-template-columns:1fr;gap:5px}.cta-inner{align-items:flex-start;flex-direction:column}.form{padding:20px}.foot{flex-direction:column;align-items:flex-start!important}.wa-float{right:13px;bottom:13px;padding:11px 15px}}
+    :root{
+      --bg:#101010;
+      --panel:#181818;
+      --panel2:#202020;
+      --gold:#c9a45c;
+      --gold2:#e5c987;
+      --white:#f5f2eb;
+      --muted:#b7b1a5;
+      --line:rgba(201,164,92,.23);
+      --max:1160px
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--white);
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+      line-height:1.6
+    }
+
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .eyebrow{
+      color:var(--gold2);
+      text-transform:uppercase;
+      letter-spacing:.2em;
+      font-size:.73rem;
+      font-weight:800
+    }
+    .gold{color:var(--gold2)}
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:14px 20px;
+      border-radius:4px;
+      font-weight:800;
+      letter-spacing:.02em;
+      transition:.2s;
+      border:1px solid var(--gold);
+      cursor:pointer
+    }
+    .btn-primary{background:var(--gold);color:#17130c}
+    .btn-primary:hover{background:var(--gold2);transform:translateY(-2px)}
+    .btn-outline{color:var(--gold2);background:transparent}
+    .btn-outline:hover{background:rgba(201,164,92,.1)}
+
+    header{
+      position:sticky;
+      top:0;
+      z-index:20;
+      background:rgba(16,16,16,.94);
+      backdrop-filter:blur(14px);
+      border-bottom:1px solid var(--line)
+    }
+    .nav{
+      height:78px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      font-weight:900;
+      letter-spacing:.06em
+    }
+    .brand-mark{display:none}
+    .brand small{
+      display:block;
+      color:var(--muted);
+      font-size:.58rem;
+      letter-spacing:.2em;
+      font-weight:700;
+      margin-top:-3px
+    }
+    .links{display:flex;gap:25px;color:#ddd6c9;font-size:.88rem}
+    .links a:hover{color:var(--gold2)}
+    .nav-cta{white-space:nowrap}
+    .menu{
+      display:none;
+      background:none;
+      border:1px solid var(--line);
+      color:var(--white);
+      padding:9px 12px;
+      border-radius:4px
+    }
+
+    .hero{
+      position:relative;
+      overflow:hidden;
+      min-height:650px;
+      display:flex;
+      align-items:center;
+      border-bottom:1px solid var(--line);
+      background:
+        radial-gradient(ellipse at 78% 45%,rgba(201,164,92,.17),transparent 34%),
+        linear-gradient(115deg,#101010 0%,#141414 55%,#1d1a14 100%)
+    }
+    .hero:before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:repeating-linear-gradient(135deg,transparent 0 42px,rgba(255,255,255,.018) 43px 44px);
+      mask-image:linear-gradient(90deg,transparent,black)
+    }
+    .hero-grid{
+      position:relative;
+      display:grid;
+      grid-template-columns:1.05fr .95fr;
+      align-items:center;
+      gap:50px;
+      padding:86px 0
+    }
+    .hero h1{
+      font-size:clamp(2.7rem,6vw,5.5rem);
+      line-height:.99;
+      letter-spacing:-.055em;
+      margin:18px 0 22px;
+      max-width:720px
+    }
+    .hero p{
+      font-size:1.08rem;
+      color:#c9c2b6;
+      max-width:560px;
+      margin:0 0 30px
+    }
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+    .hero-note{margin-top:24px;color:var(--muted);font-size:.82rem}
+    .hero-art{
+      min-height:420px;
+      position:relative;
+      display:grid;
+      place-items:center
+    }
+    .hero-logo{
+      display:block;
+      width:min(100%,500px);
+      height:auto;
+      object-fit:contain;
+      filter:drop-shadow(0 24px 35px rgba(0,0,0,.48));
+      border:1px solid rgba(201,164,92,.22);
+      border-radius:3px
+    }
+    .art-label{
+      position:absolute;
+      bottom:10px;
+      right:4%;
+      border-left:2px solid var(--gold);
+      padding-left:14px;
+      color:#d9cfbb;
+      font-size:.7rem;
+      letter-spacing:.15em;
+      text-transform:uppercase;
+      background:rgba(16,16,16,.78);
+      padding-top:7px;
+      padding-bottom:7px
+    }
+
+    section{padding:90px 0}
+    .section-head{max-width:700px;margin-bottom:42px}
+    .section-head h2{
+      font-size:clamp(2rem,4vw,3.35rem);
+      line-height:1.05;
+      letter-spacing:-.04em;
+      margin:12px 0
+    }
+    .section-head p{color:var(--muted);margin:0}
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:14px
+    }
+    .service{
+      background:linear-gradient(145deg,#1d1d1d,#141414);
+      border:1px solid var(--line);
+      padding:26px 22px;
+      min-height:250px;
+      transition:.2s
+    }
+    .service:hover{transform:translateY(-5px);border-color:var(--gold)}
+    .service-icon{
+      width:48px;
+      height:48px;
+      border:1px solid var(--gold);
+      display:grid;
+      place-items:center;
+      color:var(--gold2);
+      font-size:1.35rem;
+      margin-bottom:25px
+    }
+    .service h3{margin:0 0 9px;font-size:1.15rem}
+    .service p{color:var(--muted);font-size:.9rem;margin:0}
+    .service a{
+      display:inline-block;
+      margin-top:18px;
+      color:var(--gold2);
+      font-size:.82rem;
+      font-weight:800
+    }
+
+    .about{
+      background:#151515;
+      border-block:1px solid var(--line)
+    }
+    .about-grid{
+      display:grid;
+      grid-template-columns:.9fr 1.1fr;
+      gap:65px;
+      align-items:center
+    }
+    .about-photo-wrap{
+      min-height:390px;
+      border:1px solid var(--line);
+      background:#111;
+      position:relative;
+      overflow:hidden;
+      border-radius:3px
+    }
+    .about-photo{
+      display:block;
+      width:100%;
+      height:430px;
+      object-fit:cover;
+      object-position:center 40%;
+      transition:transform .4s ease
+    }
+    .about-photo-wrap:hover .about-photo{transform:scale(1.025)}
+    .about-copy h2{
+      font-size:clamp(2rem,4vw,3.2rem);
+      line-height:1.05;
+      margin:12px 0 20px;
+      letter-spacing:-.04em
+    }
+    .about-copy p{color:var(--muted)}
+    .ticks{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:12px;
+      margin:25px 0
+    }
+    .tick{color:#e8e1d4;font-size:.9rem}
+    .tick:before{
+      content:"✓";
+      color:var(--gold2);
+      font-weight:900;
+      margin-right:10px
+    }
+
+    .emergency{
+      background:linear-gradient(120deg,#211b10,#151515 65%);
+      border-block:1px solid var(--line)
+    }
+    .emergency-grid{
+      display:grid;
+      grid-template-columns:1.2fr .8fr;
+      gap:35px;
+      align-items:center
+    }
+    .emergency h2{
+      font-size:clamp(2rem,4vw,3.4rem);
+      line-height:1.04;
+      margin:12px 0
+    }
+    .emergency p{color:var(--muted);max-width:650px}
+    .emergency-card{
+      border:1px solid var(--gold);
+      padding:28px;
+      background:#111;
+      text-align:center
+    }
+    .emergency-card strong{
+      display:block;
+      font-size:clamp(1.7rem,3vw,2.4rem);
+      color:var(--gold2);
+      margin:8px 0
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px
+    }
+    .gallery-card{
+      background:#181818;
+      border:1px solid var(--line);
+      overflow:hidden
+    }
+    .gallery-card img{
+      display:block;
+      width:100%;
+      height:260px;
+      object-fit:cover
+    }
+    .gallery-caption{padding:18px}
+    .gallery-caption h3{margin:0 0 5px}
+    .gallery-caption p{color:var(--muted);font-size:.88rem;margin:0}
+
+    .process{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px
+    }
+    .step{border-top:1px solid var(--gold);padding:20px 4px}
+    .step b{font-size:2rem;color:var(--gold);letter-spacing:-.06em}
+    .step h3{margin:8px 0}
+    .step p{color:var(--muted);font-size:.9rem;margin:0}
+
+    .cta-band{
+      background:linear-gradient(110deg,#c9a45c,#e2c47f);
+      color:#17130c;
+      padding:54px 0
+    }
+    .cta-inner{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:25px
+    }
+    .cta-inner h2{
+      font-size:clamp(1.8rem,3.5vw,2.8rem);
+      line-height:1.05;
+      margin:0 0 8px;
+      letter-spacing:-.04em
+    }
+    .cta-inner p{margin:0;color:#3e3320}
+    .cta-band .btn{
+      border-color:#17130c;
+      background:#17130c;
+      color:#f5e5bd
+    }
+    .cta-band .btn:hover{background:#302515}
+
+    .contact{
+      background:#151515;
+      border-top:1px solid var(--line)
+    }
+    .contact-grid{
+      display:grid;
+      grid-template-columns:.85fr 1.15fr;
+      gap:55px
+    }
+    .contact-info h2{
+      font-size:clamp(2rem,4vw,3.2rem);
+      line-height:1.05;
+      margin:12px 0 18px
+    }
+    .contact-info p{color:var(--muted)}
+    .contact-item{padding:17px 0;border-bottom:1px solid var(--line)}
+    .contact-item small{
+      display:block;
+      color:var(--gold2);
+      text-transform:uppercase;
+      letter-spacing:.14em;
+      font-size:.68rem;
+      font-weight:800
+    }
+    .contact-item a,.contact-item span{font-size:1.05rem;font-weight:700}
+
+    .form{
+      background:#1d1d1d;
+      border:1px solid var(--line);
+      padding:28px
+    }
+    .form h3{margin:0 0 6px;font-size:1.4rem}
+    .form>p{margin:0 0 22px;color:var(--muted);font-size:.9rem}
+    .field{margin-bottom:15px}
+    .field label{
+      display:block;
+      font-size:.78rem;
+      color:#d7cdbb;
+      margin-bottom:6px
+    }
+    .field input,.field select,.field textarea{
+      width:100%;
+      background:#111;
+      border:1px solid #494237;
+      color:var(--white);
+      padding:13px 12px;
+      border-radius:3px;
+      font:inherit
+    }
+    .field textarea{min-height:105px;resize:vertical}
+    .field input:focus,.field select:focus,.field textarea:focus{outline:1px solid var(--gold)}
+    .form .btn{width:100%}
+    .privacy{font-size:.72rem!important;color:#9e978a!important;margin:12px 0 0!important}
+
+    footer{padding:30px 0;color:#a8a092;font-size:.8rem}
+    footer .foot{
+      display:flex;
+      justify-content:space-between;
+      gap:20px;
+      align-items:center
+    }
+    footer strong{color:var(--gold2);letter-spacing:.08em}
+    .wa-float{
+      position:fixed;
+      right:22px;
+      bottom:22px;
+      z-index:30;
+      background:#c9a45c;
+      color:#17130c;
+      border-radius:50px;
+      padding:13px 18px;
+      font-weight:900;
+      box-shadow:0 8px 30px #0008;
+      border:1px solid #f0d99e
+    }
+    .wa-float:hover{transform:translateY(-3px)}
+
+    @media(max-width:900px){
+      .links{
+        display:none;
+        position:absolute;
+        top:78px;
+        left:0;
+        right:0;
+        background:#141414;
+        padding:22px;
+        flex-direction:column;
+        border-bottom:1px solid var(--line)
+      }
+      .links.open{display:flex}
+      .menu{display:block}
+      .nav-cta{display:none}
+      .hero-grid,.about-grid,.contact-grid,.emergency-grid{grid-template-columns:1fr}
+      .hero{min-height:auto}
+      .hero-grid{padding:75px 0 50px;gap:15px}
+      .hero-art{min-height:260px}
+      .hero-logo{width:min(100%,430px)}
+      .art-label{bottom:0}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .about-grid{gap:35px}
+      .about-photo-wrap{min-height:270px}
+      .about-photo{height:350px}
+      .contact-grid{gap:35px}
+    }
+
+    @media(max-width:560px){
+      .wrap{width:min(var(--max),calc(100% - 30px))}
+      .nav{height:68px}
+      .links{top:68px}
+      .brand-mark{width:38px;height:38px}
+      .brand{font-size:.9rem}
+      .hero h1{font-size:3.05rem}
+      .hero p{font-size:1rem}
+      .hero-grid{padding:65px 0 35px}
+      .hero-art{min-height:220px}
+      .hero-logo{width:100%}
+      .services{grid-template-columns:1fr}
+      .gallery{grid-template-columns:1fr}
+      .gallery-card img{height:230px}
+      .service{min-height:0}
+      .section-head{margin-bottom:28px}
+      section{padding:65px 0}
+      .ticks{grid-template-columns:1fr}
+      .process{grid-template-columns:1fr;gap:5px}
+      .cta-inner{align-items:flex-start;flex-direction:column}
+      .form{padding:20px}
+      .foot{flex-direction:column;align-items:flex-start!important}
+      .wa-float{right:13px;bottom:13px;padding:11px 15px}
+    }
   </style>
 </head>
+
 <body>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#inicio" aria-label="JP Cerrajeros, inicio"><span>JP CERRAJEROS<small>HIERRO · ALUMINIO · AUTOMATISMOS</small></span></a>
-    <nav class="links" id="navlinks"><a href="#servicios">Servicios</a><a href="#urgencias">Urgencias 24 h</a><a href="#trabajos">Trabajos</a><a href="#nosotros">La empresa</a><a href="#proceso">Cómo trabajamos</a><a href="#contacto">Contacto</a></nav>
+    <a class="brand" href="#inicio" aria-label="JP Cerrajeros, inicio">
+      <span>JP CERRAJEROS<small>HIERRO · ALUMINIO · AUTOMATISMOS</small></span>
+    </a>
+    <nav class="links" id="navlinks">
+      <a href="#servicios">Servicios</a>
+      <a href="#urgencias">Urgencias 24 h</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#nosotros">La empresa</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
     <a class="btn btn-primary nav-cta" href="tel:+34696257270">Llamar ahora</a>
     <button class="menu" id="menu" aria-label="Abrir menú" aria-expanded="false">Menú ☰</button>
   </div>
 </header>
+
 <main>
   <section class="hero" id="inicio">
     <div class="wrap hero-grid">
@@ -40,69 +510,239 @@
         <div class="eyebrow">Archena · Región de Murcia</div>
         <h1>Metal hecho a medida.<br><span class="gold">Soluciones que duran.</span></h1>
         <p>Cerrajería, trabajos de hierro y aluminio y automatismos para viviendas, comunidades y empresas. Cuéntanos qué necesitas y solicita tu presupuesto sin compromiso.</p>
-        <div class="hero-actions"><a class="btn btn-primary" href="#contacto">Solicitar presupuesto <span>↗</span></a><a class="btn btn-outline" href="https://wa.me/34696257270?text=Hola%2C%20quiero%20solicitar%20un%20presupuesto%20a%20JP%20Cerrajeros." target="_blank" rel="noopener">WhatsApp</a></div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contacto">Solicitar presupuesto <span>↗</span></a>
+          <a class="btn btn-outline" href="https://wa.me/34696257270?text=Hola%2C%20quiero%20solicitar%20un%20presupuesto%20a%20JP%20Cerrajeros." target="_blank" rel="noopener">WhatsApp</a>
+        </div>
         <div class="hero-note">Cerrajería urgente 24 horas, 365 días. Atención en toda la Región de Murcia.</div>
       </div>
-      <div class="hero-art"><img class="hero-logo" src="assets/logo-jp-cerrajeros.webp" alt="Logotipo JP Cerrajeros: seguridad, confianza y rapidez; hierro, aluminio y automatismos"><div class="art-label">Tu identidad. Nuestro compromiso.</div></div>
+      <div class="hero-art">
+        <img class="hero-logo" src="assets/logo-jp-cerrajeros.webp" alt="Logotipo JP Cerrajeros: seguridad, confianza y rapidez; hierro, aluminio y automatismos">
+        <div class="art-label">Tu identidad. Nuestro compromiso.</div>
+      </div>
     </div>
   </section>
 
   <section id="servicios">
     <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Qué hacemos</div><h2>Un equipo para tus <span class="gold">proyectos metálicos.</span></h2><p>Desde una reparación puntual hasta un trabajo fabricado a medida. Estudiamos cada necesidad y te proponemos una solución práctica y cuidada.</p></div>
+      <div class="section-head">
+        <div class="eyebrow">Qué hacemos</div>
+        <h2>Un equipo para tus <span class="gold">proyectos metálicos.</span></h2>
+        <p>Desde una reparación puntual hasta un trabajo fabricado a medida. Estudiamos cada necesidad y te proponemos una solución práctica y cuidada.</p>
+      </div>
       <div class="services">
-        <article class="service"><div class="service-icon">⚒</div><h3>Hierro y acero</h3><p>Fabricación y montaje de puertas, rejas, barandillas, estructuras y soluciones metálicas a medida.</p><a href="#contacto">Consultar este servicio →</a></article>
-        <article class="service"><div class="service-icon">▤</div><h3>Aluminio</h3><p>Puertas, ventanas, cerramientos y trabajos de aluminio adaptados a cada espacio y proyecto.</p><a href="#contacto">Consultar este servicio →</a></article>
-        <article class="service"><div class="service-icon">⚙</div><h3>Automatismos</h3><p>Instalación, sustitución y reparación de motores para puertas de garaje, cancelas y accesos automáticos.</p><a href="#contacto">Consultar este servicio →</a></article>
-        <article class="service"><div class="service-icon">⌑</div><h3>Cerrajería</h3><p>Soluciones de cerraduras, bombillos, ajustes, mantenimiento y reparación de accesos.</p><a href="#contacto">Consultar este servicio →</a></article>
+        <article class="service">
+          <div class="service-icon">⚒</div>
+          <h3>Hierro y acero</h3>
+          <p>Fabricación y montaje de puertas, rejas, barandillas, estructuras y soluciones metálicas a medida.</p>
+          <a href="#contacto">Consultar este servicio →</a>
+        </article>
+        <article class="service">
+          <div class="service-icon">▤</div>
+          <h3>Aluminio</h3>
+          <p>Puertas, ventanas, cerramientos y trabajos de aluminio adaptados a cada espacio y proyecto.</p>
+          <a href="#contacto">Consultar este servicio →</a>
+        </article>
+        <article class="service">
+          <div class="service-icon">⚙</div>
+          <h3>Automatismos</h3>
+          <p>Instalación, sustitución y reparación de motores para puertas de garaje, cancelas y accesos automáticos.</p>
+          <a href="#contacto">Consultar este servicio →</a>
+        </article>
+        <article class="service">
+          <div class="service-icon">⌑</div>
+          <h3>Cerrajería</h3>
+          <p>Soluciones de cerraduras, bombillos, ajustes, mantenimiento y reparación de accesos.</p>
+          <a href="#contacto">Consultar este servicio →</a>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="emergency" id="urgencias"><div class="wrap emergency-grid"><div><div class="eyebrow">Cerrajería urgente · 24 horas · 365 días</div><h2>¿Problemas con tu <span class="gold">puerta o cerradura?</span></h2><p>Atención directa para aperturas de puertas, cambios de bombillos, cerraduras y reparaciones. Servicio urgente en toda la Región de Murcia, con presupuesto por teléfono según el trabajo y el desplazamiento.</p><div class="hero-actions"><a class="btn btn-primary" href="tel:+34696257270">Llamar ahora · 696 257 270</a><a class="btn btn-outline" href="https://wa.me/34696257270?text=Hola%2C%20necesito%20un%20servicio%20urgente%20de%20cerrajer%C3%ADa." target="_blank" rel="noopener">WhatsApp</a></div></div><div class="emergency-card"><div class="eyebrow">Disponibilidad</div><strong>24 H · 365 DÍAS</strong><span>Atención directa por el propietario</span><p>Archena y toda la Región de Murcia</p></div></div></section>
+  <section class="emergency" id="urgencias">
+    <div class="wrap emergency-grid">
+      <div>
+        <div class="eyebrow">Cerrajería urgente · 24 horas · 365 días</div>
+        <h2>¿Problemas con tu <span class="gold">puerta o cerradura?</span></h2>
+        <p>Atención directa para aperturas de puertas, cambios de bombillos, cerraduras y reparaciones. Servicio urgente en toda la Región de Murcia, con presupuesto por teléfono según el trabajo y el desplazamiento.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:+34696257270">Llamar ahora · 696 257 270</a>
+          <a class="btn btn-outline" href="https://wa.me/34696257270?text=Hola%2C%20necesito%20un%20servicio%20urgente%20de%20cerrajer%C3%ADa." target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="emergency-card">
+        <div class="eyebrow">Disponibilidad</div>
+        <strong>24 H · 365 DÍAS</strong>
+        <span>Atención directa por el propietario</span>
+        <p>Archena y toda la Región de Murcia</p>
+      </div>
+    </div>
+  </section>
 
-  <section id="trabajos"><div class="wrap"><div class="section-head"><div class="eyebrow">Galería de trabajos</div><h2>Trabajos realizados con <span class="gold">cuidado y oficio.</span></h2><p>Una muestra de trabajos realizados. Iremos ampliando esta galería con más proyectos propios.</p></div><div class="gallery" id="galleryGrid"><article class="gallery-card"><img src="assets/trabajos/trabajo-aluminio-puerta-ventana.webp" alt="Puerta balconera y ventana de aluminio instaladas en una vivienda"><div class="gallery-caption"><h3>Carpintería de aluminio</h3><p>Puerta balconera y ventana de aluminio en vivienda.</p></div></article></div></div></section>
+  <section id="trabajos">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Galería de trabajos</div>
+        <h2>Trabajos realizados con <span class="gold">cuidado y oficio.</span></h2>
+        <p>Una muestra de trabajos realizados. Iremos ampliando esta galería con más proyectos propios.</p>
+      </div>
+      <div class="gallery" id="galleryGrid">
+        <article class="gallery-card">
+          <img src="assets/trabajos/trabajo-aluminio-puerta-ventana.webp" alt="Puerta balconera y ventana de aluminio instaladas en una vivienda">
+          <div class="gallery-caption">
+            <h3>Carpintería de aluminio</h3>
+            <p>Puerta balconera y ventana de aluminio en vivienda.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
   <section class="about" id="nosotros">
     <div class="wrap about-grid">
-      <div class="about-photo-wrap"><img class="about-photo" src="assets/foto-jp-taller.png" alt="Profesional de JP Cerrajeros trabajando en soldadura" loading="lazy"></div>
-      <div class="about-copy"><div class="eyebrow">Sobre JP Cerrajeros</div><h2>Oficio, atención cercana y <span class="gold">soluciones a medida.</span></h2><p>Somos un negocio especializado en cerrajería, hierro, aluminio y automatismos. Trabajamos para particulares, comunidades de propietarios, profesionales de la construcción y empresas.</p><p>Escuchamos lo que necesitas, valoramos el trabajo y te explicamos la solución antes de empezar. Nuestro compromiso es ofrecer un trato directo y un acabado cuidado.</p><div class="ticks"><div class="tick">Presupuestos personalizados</div><div class="tick">Atención directa</div><div class="tick">Trabajos a medida</div><div class="tick">Servicio en Murcia</div></div><a class="btn btn-outline" href="#contacto">Hablar de tu proyecto</a></div>
+      <div class="about-photo-wrap">
+        <img
+          class="about-photo"
+          src="./assets/Soldador%20trabajando%20en%20taller%20metal%C3%BArgico.png"
+          alt="Profesional de JP Cerrajeros trabajando en soldadura"
+          loading="lazy"
+          onerror="this.style.display='none';this.parentElement.style.minHeight='200px';"
+        >
+      </div>
+      <div class="about-copy">
+        <div class="eyebrow">Sobre JP Cerrajeros</div>
+        <h2>Oficio, atención cercana y <span class="gold">soluciones a medida.</span></h2>
+        <p>Somos un negocio especializado en cerrajería, hierro, aluminio y automatismos. Trabajamos para particulares, comunidades de propietarios, profesionales de la construcción y empresas.</p>
+        <p>Escuchamos lo que necesitas, valoramos el trabajo y te explicamos la solución antes de empezar. Nuestro compromiso es ofrecer un trato directo y un acabado cuidado.</p>
+        <div class="ticks">
+          <div class="tick">Presupuestos personalizados</div>
+          <div class="tick">Atención directa</div>
+          <div class="tick">Trabajos a medida</div>
+          <div class="tick">Servicio en Murcia</div>
+        </div>
+        <a class="btn btn-outline" href="#contacto">Hablar de tu proyecto</a>
+      </div>
     </div>
   </section>
 
   <section id="proceso">
-    <div class="wrap"><div class="section-head"><div class="eyebrow">Sencillo y transparente</div><h2>De la idea al <span class="gold">trabajo terminado.</span></h2><p>Queremos que sepas qué esperar en cada paso.</p></div>
-      <div class="process"><div class="step"><b>01</b><h3>Cuéntanos qué necesitas</h3><p>Llámanos o envíanos un WhatsApp con una breve descripción y, si puedes, fotografías o medidas.</p></div><div class="step"><b>02</b><h3>Valoramos y presupuestamos</h3><p>Revisamos el trabajo, resolvemos tus dudas y preparamos una propuesta adaptada a tu proyecto.</p></div><div class="step"><b>03</b><h3>Fabricación o instalación</h3><p>Coordinamos contigo la ejecución y realizamos el trabajo acordado.</p></div></div>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Sencillo y transparente</div>
+        <h2>De la idea al <span class="gold">trabajo terminado.</span></h2>
+        <p>Queremos que sepas qué esperar en cada paso.</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <b>01</b>
+          <h3>Cuéntanos qué necesitas</h3>
+          <p>Llámanos o envíanos un WhatsApp con una breve descripción y, si puedes, fotografías o medidas.</p>
+        </div>
+        <div class="step">
+          <b>02</b>
+          <h3>Valoramos y presupuestamos</h3>
+          <p>Revisamos el trabajo, resolvemos tus dudas y preparamos una propuesta adaptada a tu proyecto.</p>
+        </div>
+        <div class="step">
+          <b>03</b>
+          <h3>Fabricación o instalación</h3>
+          <p>Coordinamos contigo la ejecución y realizamos el trabajo acordado.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="cta-band"><div class="wrap cta-inner"><div><h2>¿Tienes un proyecto en mente?</h2><p>Cuéntanos qué necesitas. Estaremos encantados de valorarlo.</p></div><a class="btn" href="https://wa.me/34696257270?text=Hola%2C%20quiero%20pedir%20un%20presupuesto." target="_blank" rel="noopener">Pedir presupuesto por WhatsApp ↗</a></div></section>
+  <section class="cta-band">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>¿Tienes un proyecto en mente?</h2>
+        <p>Cuéntanos qué necesitas. Estaremos encantados de valorarlo.</p>
+      </div>
+      <a class="btn" href="https://wa.me/34696257270?text=Hola%2C%20quiero%20pedir%20un%20presupuesto." target="_blank" rel="noopener">Pedir presupuesto por WhatsApp ↗</a>
+    </div>
+  </section>
 
   <section class="contact" id="contacto">
     <div class="wrap contact-grid">
-      <div class="contact-info"><div class="eyebrow">Contacto</div><h2>Hablemos de tu <span class="gold">proyecto.</span></h2><p>Para solicitar presupuesto, consultar un servicio o concertar una visita, ponte en contacto con nosotros.</p>
-        <div class="contact-item"><small>Teléfono</small><a href="tel:+34696257270">696 257 270</a></div>
-        <div class="contact-item"><small>WhatsApp</small><a href="https://wa.me/34696257270" target="_blank" rel="noopener">Enviar un mensaje ↗</a></div>
-        <div class="contact-item"><small>Zona de trabajo</small><span>Toda la Región de Murcia · Base en Archena</span></div>
+      <div class="contact-info">
+        <div class="eyebrow">Contacto</div>
+        <h2>Hablemos de tu <span class="gold">proyecto.</span></h2>
+        <p>Para solicitar presupuesto, consultar un servicio o concertar una visita, ponte en contacto con nosotros.</p>
+        <div class="contact-item">
+          <small>Teléfono</small>
+          <a href="tel:+34696257270">696 257 270</a>
+        </div>
+        <div class="contact-item">
+          <small>WhatsApp</small>
+          <a href="https://wa.me/34696257270" target="_blank" rel="noopener">Enviar un mensaje ↗</a>
+        </div>
+        <div class="contact-item">
+          <small>Zona de trabajo</small>
+          <span>Toda la Región de Murcia · Base en Archena</span>
+        </div>
       </div>
-      <form class="form" id="quoteForm"><h3>Solicita tu presupuesto</h3><p>Rellena estos datos y se abrirá WhatsApp con tu solicitud preparada.</p>
-        <div class="field"><label for="name">Nombre</label><input id="name" name="name" autocomplete="name" required placeholder="Tu nombre"></div>
-        <div class="field"><label for="service">¿Qué servicio necesitas?</label><select id="service" name="service" required><option value="">Selecciona un servicio</option><option>Hierro y acero</option><option>Aluminio</option><option>Automatismos</option><option>Cerrajería urgente 24 horas</option><option>Cerrajería</option><option>Otro / No lo tengo claro</option></select></div>
-        <div class="field"><label for="location">Localidad</label><input id="location" name="location" placeholder="Ej. Archena"></div>
-        <div class="field"><label for="message">Cuéntanos brevemente el trabajo</label><textarea id="message" name="message" required placeholder="Describe lo que necesitas. Puedes enviar después fotografías por WhatsApp."></textarea></div>
+
+      <form class="form" id="quoteForm">
+        <h3>Solicita tu presupuesto</h3>
+        <p>Rellena estos datos y se abrirá WhatsApp con tu solicitud preparada.</p>
+        <div class="field">
+          <label for="name">Nombre</label>
+          <input id="name" name="name" autocomplete="name" required placeholder="Tu nombre">
+        </div>
+        <div class="field">
+          <label for="service">¿Qué servicio necesitas?</label>
+          <select id="service" name="service" required>
+            <option value="">Selecciona un servicio</option>
+            <option>Hierro y acero</option>
+            <option>Aluminio</option>
+            <option>Automatismos</option>
+            <option>Cerrajería urgente 24 horas</option>
+            <option>Cerrajería</option>
+            <option>Otro / No lo tengo claro</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="location">Localidad</label>
+          <input id="location" name="location" placeholder="Ej. Archena">
+        </div>
+        <div class="field">
+          <label for="message">Cuéntanos brevemente el trabajo</label>
+          <textarea id="message" name="message" required placeholder="Describe lo que necesitas. Puedes enviar después fotografías por WhatsApp."></textarea>
+        </div>
         <button class="btn btn-primary" type="submit">Enviar solicitud por WhatsApp ↗</button>
         <p class="privacy">Al continuar, se abrirá WhatsApp para que revises y envíes el mensaje. No se almacenan datos en esta web.</p>
       </form>
     </div>
   </section>
 </main>
-<footer><div class="wrap foot"><div><strong>JP CERRAJEROS</strong><br>Hierro · Aluminio · Automatismos</div><div>Archena · Región de Murcia y alrededores</div><div>© <span id="year"></span> JP Cerrajeros</div></div></footer>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>JP CERRAJEROS</strong><br>Hierro · Aluminio · Automatismos</div>
+    <div>Archena · Región de Murcia y alrededores</div>
+    <div>© <span id="year"></span> JP Cerrajeros</div>
+  </div>
+</footer>
+
 <a class="wa-float" href="https://wa.me/34696257270?text=Hola%2C%20contacto%20con%20JP%20Cerrajeros." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">WhatsApp ↗</a>
+
 <script>
-  const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
-  menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
-  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
-  document.getElementById('year').textContent=new Date().getFullYear();
+  const menu = document.getElementById('menu');
+  const nav = document.getElementById('navlinks');
+
+  menu.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menu.setAttribute('aria-expanded', String(open));
+  });
+
+  nav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menu.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
 
   // GALERÍA: carga los trabajos publicados desde el administrador.
   fetch('./content/galeria.json')
@@ -122,9 +762,11 @@
 
         const img = document.createElement('img');
         const imagePath = item.image || '';
+
         img.src = imagePath.startsWith('/')
           ? '.' + imagePath
           : imagePath;
+
         img.alt = item.alt || item.title || 'Trabajo realizado por JP Cerrajeros';
         img.loading = 'lazy';
 
@@ -144,14 +786,27 @@
     })
     .catch(error => console.error('Error en la galería:', error));
 
-  document.getElementById('quoteForm').addEventListener('submit',e=>{
+  // FORMULARIO: prepara el mensaje y abre WhatsApp.
+  document.getElementById('quoteForm').addEventListener('submit', e => {
     e.preventDefault();
-    const name=document.getElementById('name').value.trim();
-    const service=document.getElementById('service').value;
-    const location=document.getElementById('location').value.trim();
-    const message=document.getElementById('message').value.trim();
-    const text=`Hola, soy ${name}. Quiero solicitar un presupuesto.\nServicio: ${service}\nLocalidad: ${location||'No indicada'}\nTrabajo: ${message}\n\nGracias.`;
-    window.open('https://wa.me/34696257270?text='+encodeURIComponent(text),'_blank','noopener');
+
+    const name = document.getElementById('name').value.trim();
+    const service = document.getElementById('service').value;
+    const location = document.getElementById('location').value.trim();
+    const message = document.getElementById('message').value.trim();
+
+    const text = `Hola, soy ${name}. Quiero solicitar un presupuesto.
+Servicio: ${service}
+Localidad: ${location || 'No indicada'}
+Trabajo: ${message}
+
+Gracias.`;
+
+    window.open(
+      'https://wa.me/34696257270?text=' + encodeURIComponent(text),
+      '_blank',
+      'noopener'
+    );
   });
 </script>
 </body>
