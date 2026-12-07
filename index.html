@@ -210,23 +210,23 @@
     @media(max-width:700px){.landing-hero-v4{min-height:calc(100svh - 68px);padding:48px 0 26px}.landing-content-v4 h1{font-size:clamp(2.75rem,12vw,4.4rem)}.landing-kicker{font-size:.61rem;letter-spacing:.15em}.landing-proof-v4{margin-top:42px;flex-direction:column}.landing-proof-v4>div{border-right:0;border-bottom:1px solid rgba(232,204,142,.2);padding:12px}.landing-proof-v4>div:last-child{border-bottom:0}.landing-actions-v4{flex-direction:column;align-items:stretch;max-width:340px;margin:auto}.landing-actions-v4 .btn{width:100%}.landing-scroll-v4{margin-top:22px}}
   
 
-/* Ajuste final exclusivo para móviles: mostrar la fotografía completa */
+/* Ajuste móvil v3: fotografía a sangre, sin huecos negros */
 @media (max-width: 760px) {
   .landing-hero-v4 .landing-photo {
-    background-size: 100% auto !important;
-    background-position: center center !important;
+    background-size: cover !important;
+    background-position: 58% center !important;
     background-repeat: no-repeat !important;
     background-color: #08090b !important;
     transform: none !important;
-    filter: brightness(1.12) saturate(1.06) !important;
+    filter: brightness(1.16) saturate(1.06) !important;
   }
 
   .landing-hero-v4 .landing-shade {
     background:
       linear-gradient(180deg,
-        rgba(5,6,8,.28) 0%,
-        rgba(5,6,8,.18) 42%,
-        rgba(5,6,8,.72) 100%) !important;
+        rgba(5,6,8,.30) 0%,
+        rgba(5,6,8,.22) 42%,
+        rgba(5,6,8,.68) 100%) !important;
   }
 }
 
