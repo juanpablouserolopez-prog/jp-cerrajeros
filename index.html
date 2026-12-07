@@ -230,6 +230,28 @@
   }
 }
 
+
+
+/* Ajuste móvil v5: reducir moderadamente el recorte sin dejar huecos laterales */
+@media (max-width: 760px) {
+  .landing-hero-v4 .landing-photo {
+    background-size: auto 88% !important;
+    background-position: center 54% !important;
+    background-repeat: no-repeat !important;
+    background-color: #111317 !important;
+    transform: none !important;
+    filter: brightness(1.13) saturate(1.05) !important;
+  }
+
+  .landing-hero-v4 .landing-shade {
+    background:
+      linear-gradient(180deg,
+        rgba(5,6,8,.34) 0%,
+        rgba(5,6,8,.18) 42%,
+        rgba(5,6,8,.70) 100%) !important;
+  }
+}
+
 </style>
 </head>
 <body>
