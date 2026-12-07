@@ -348,6 +348,15 @@
     button.addEventListener('click',()=>openSection(button.dataset.openSection,button.dataset.gallery||''));
   });
   if(backHome) backHome.addEventListener('click',goHome);
+  // Los botones de presupuesto deben abrir la sección de contacto
+  // incluso cuando la web está mostrando solo una sección.
+  document.querySelectorAll('a[href="#contacto"]:not(#navLinks a)').forEach(link=>{
+    link.addEventListener('click',event=>{
+      event.preventDefault();
+      openSection('contacto');
+    });
+  });
+
   if(nav) nav.querySelectorAll('a').forEach(link=>{
     link.addEventListener('click',event=>{
       event.preventDefault();
