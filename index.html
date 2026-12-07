@@ -42,6 +42,36 @@
     .about-photo{width:min(100%,560px);order:2;margin:0 auto}
     .about-photo img{width:100%;height:auto;max-height:430px;object-fit:cover;object-position:center}
     @media(max-width:760px){.hero{padding:50px 0 55px}.hero-grid{display:block}.hero-copy{padding:12px 0;text-align:center}.hero h1{font-size:clamp(2.65rem,10vw,4rem);line-height:1.04;margin:17px auto 18px}.hero p{font-size:.98rem;line-height:1.62;margin-bottom:23px}.hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hero-actions .btn{padding:13px 10px;font-size:.82rem}.hero-proof{justify-content:center;gap:10px 16px;margin-top:22px}.about-grid{display:flex;flex-direction:column;gap:22px}.about-photo{width:min(100%,480px)}.about-photo img{height:auto;max-height:360px}}
+
+    /* Ajustes exclusivos para móvil: más presencia de la fotografía y botón volver separado del dock. */
+    @media(max-width:760px){
+      .landing-photo{
+        background-position:58% center;
+        transform:scale(1.035);
+        filter:brightness(1.22) saturate(1.08);
+      }
+      .landing-shade{
+        background:
+          linear-gradient(180deg,rgba(5,6,8,.38) 0%,rgba(5,6,8,.24) 38%,rgba(5,6,8,.66) 100%),
+          linear-gradient(90deg,rgba(5,6,8,.12),rgba(5,6,8,.04),rgba(5,6,8,.12));
+      }
+      .landing-content-v4 h1,
+      .landing-content-v4>p{
+        text-shadow:0 3px 18px rgba(0,0,0,.85);
+      }
+      body.content-mode .back-home{
+        left:50%;
+        right:auto;
+        bottom:calc(76px + env(safe-area-inset-bottom));
+        transform:translateX(-50%);
+        width:max-content;
+        max-width:calc(100% - 28px);
+        white-space:nowrap;
+        text-align:center;
+        padding:11px 17px;
+        z-index:70;
+      }
+    }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
     /* Servicios: tarjetas editoriales con fotografía */
