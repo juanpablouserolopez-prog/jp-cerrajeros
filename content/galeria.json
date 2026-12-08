@@ -36,6 +36,30 @@
       "description": "Fabricación en taller de base para mesa, elaborada con tubo cuadrado de hierro y uniones soldadas.",
       "image": "/assets/trabajos/base-mesa-hierro.webp",
       "alt": "Base de mesa fabricada con tubo cuadrado de hierro soldado"
+    },
+    {
+      "title": "Puerta de hierro con barrotes",
+      "description": "Fabricación e instalación de puerta de hierro blanca con barrotes verticales de seguridad.",
+      "image": "/assets/trabajos/puerta-reja-hierro-blanca.webp",
+      "alt": "Puerta de hierro blanca con barrotes verticales instalada en vivienda"
+    },
+    {
+      "title": "Puerta peatonal de hierro",
+      "description": "Fabricación e instalación de puerta peatonal de hierro con paneles horizontales y acabado marrón.",
+      "image": "/assets/trabajos/puerta-peatonal-hierro-marron.webp",
+      "alt": "Puerta peatonal de hierro marrón con paneles horizontales"
+    },
+    {
+      "title": "Puerta corredera de hierro en fabricación",
+      "description": "Fabricación en taller de puerta corredera de hierro con diseño de paneles horizontales.",
+      "image": "/assets/trabajos/puerta-corredera-hierro-fabricacion.webp",
+      "alt": "Puerta corredera de hierro en proceso de fabricación en taller"
+    },
+    {
+      "title": "Puerta corredera de hierro instalada",
+      "description": "Puerta corredera de hierro de grandes dimensiones con puerta peatonal integrada.",
+      "image": "/assets/trabajos/puerta-corredera-hierro-peatonal.webp",
+      "alt": "Puerta corredera de hierro gris antracita con puerta peatonal integrada"
     }
   ]
 }
