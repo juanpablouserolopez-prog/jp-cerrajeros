@@ -24,6 +24,18 @@
       "description": "Fabricación e instalación de reja de hierro para ventana, realizada a medida.",
       "image": "/assets/trabajos/reja-hierro-ventana.webp.jpeg",
       "alt": "Reja de hierro instalada en ventana de fachada de piedra"
+    },
+    {
+      "title": "Reja ornamental de hierro",
+      "description": "Fabricación e instalación de reja ornamental de hierro para ventana, con detalles decorativos y acabado negro.",
+      "image": "/assets/trabajos/reja-ornamental-ventana.webp",
+      "alt": "Reja ornamental de hierro negro instalada en ventana"
+    },
+    {
+      "title": "Base de mesa de hierro a medida",
+      "description": "Fabricación en taller de base para mesa, elaborada con tubo cuadrado de hierro y uniones soldadas.",
+      "image": "/assets/trabajos/base-mesa-hierro.webp",
+      "alt": "Base de mesa fabricada con tubo cuadrado de hierro soldado"
     }
   ]
 }
