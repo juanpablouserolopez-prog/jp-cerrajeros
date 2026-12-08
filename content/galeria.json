@@ -1,4 +1,3 @@
-
 {
   "items": [
     {
@@ -15,48 +14,69 @@
     },
     {
       "title": "Puerta corredera de hierro motorizada",
-      "description": "Fabricación e instalación de puerta corredera de hierro motorizada con cerramiento de chapa perforada.",
+      "description": "Fabricación e instalación de puerta corredera metálica motorizada.",
       "image": "/assets/trabajos/puerta-corredera-motorizada.webp.jpeg",
-      "alt": "Puerta corredera de hierro motorizada instalada en una vivienda"
+      "alt": "Puerta corredera metálica motorizada instalada en una vivienda"
     },
     {
       "title": "Reja de hierro para ventana",
-      "description": "Fabricación e instalación de reja de hierro para ventana, realizada a medida.",
+      "description": "Fabricación e instalación de reja metálica de seguridad a medida.",
       "image": "/assets/trabajos/reja-hierro-ventana.webp.jpeg",
-      "alt": "Reja de hierro instalada en ventana de fachada de piedra"
+      "alt": "Reja de hierro instalada en ventana de fachada"
     },
     {
       "title": "Reja ornamental de hierro",
-      "description": "Fabricación e instalación de reja ornamental de hierro para ventana, con detalles decorativos y acabado negro.",
+      "description": "Fabricación de reja ornamental de hierro para ventana.",
       "image": "/assets/trabajos/reja-ornamental-ventana.webp",
-      "alt": "Reja ornamental de hierro negro instalada en ventana"
+      "alt": "Reja ornamental negra de hierro instalada en ventana"
     },
     {
-      "title": "Base de mesa de hierro a medida",
-      "description": "Fabricación en taller de base para mesa, elaborada con tubo cuadrado de hierro y uniones soldadas.",
+      "title": "Base de mesa de hierro",
+      "description": "Fabricación de estructura metálica de tubo cuadrado para mesa.",
       "image": "/assets/trabajos/base-mesa-hierro.webp",
-      "alt": "Base de mesa fabricada con tubo cuadrado de hierro soldado"
+      "alt": "Base de mesa fabricada en hierro"
     },
     {
-      "title": "Puerta de hierro con barrotes",
-      "description": "Fabricación e instalación de puerta de hierro blanca con barrotes verticales de seguridad.",
+      "title": "Puerta de seguridad de hierro",
+      "description": "Fabricación de puerta de hierro de dos hojas con barrotes.",
       "image": "/assets/trabajos/puerta-reja-hierro-blanca.webp",
-      "alt": "Puerta de hierro blanca con barrotes verticales instalada en vivienda"
+      "alt": "Puerta blanca de hierro de dos hojas con barrotes"
     },
     {
-      
-    },
-    {
-      "title": "Puerta corredera de hierro en fabricación",
-      "description": "Fabricación en taller de puerta corredera de hierro con diseño de paneles horizontales.",
+      "title": "Fabricación de puerta corredera de hierro",
+      "description": "Proceso de fabricación de puerta corredera metálica con chapas horizontales.",
       "image": "/assets/trabajos/puerta-corredera-hierro-fabricacion.webp",
-      "alt": "Puerta corredera de hierro en proceso de fabricación en taller"
+      "alt": "Fabricación de puerta corredera de hierro en taller"
     },
     {
-      "title": "Puerta corredera de hierro instalada",
-      "description": "Puerta corredera de hierro de grandes dimensiones con puerta peatonal integrada.",
+      "title": "Puerta corredera de hierro con puerta peatonal",
+      "description": "Puerta corredera de hierro acabado antracita con puerta peatonal integrada.",
       "image": "/assets/trabajos/puerta-corredera-hierro-peatonal.webp",
-      "alt": "Puerta corredera de hierro gris antracita con puerta peatonal integrada"
+      "alt": "Puerta corredera de hierro antracita con puerta peatonal integrada"
+    },
+    {
+      "title": "Ventana de aluminio blanco",
+      "description": "Instalación de ventana de aluminio blanco con acristalamiento y franjas translúcidas.",
+      "image": "/assets/trabajos/ventana-aluminio-blanco-franjas.webp",
+      "alt": "Ventana de aluminio blanco instalada"
+    },
+    {
+      "title": "Puerta doble de aluminio blanco",
+      "description": "Puerta de aluminio blanco con doble hoja y acristalamiento.",
+      "image": "/assets/trabajos/puerta-doble-aluminio-blanco.webp",
+      "alt": "Puerta doble de aluminio blanco"
+    },
+    {
+      "title": "Ventanas y puerta de aluminio",
+      "description": "Conjunto de ventanas y puerta de aluminio blanco a medida.",
+      "image": "/assets/trabajos/ventanas-y-puerta-aluminio-blanco.webp",
+      "alt": "Conjunto de ventanas y puerta de aluminio blanco"
+    },
+    {
+      "title": "Ventana interior de aluminio",
+      "description": "Ventana de aluminio blanco con cristal translúcido.",
+      "image": "/assets/trabajos/ventana-aluminio-blanco-interior.webp",
+      "alt": "Ventana interior de aluminio blanco"
     }
   ]
 }
