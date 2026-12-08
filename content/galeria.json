@@ -1,3 +1,4 @@
+
 {
   "items": [
     {
@@ -7,10 +8,22 @@
       "alt": "Puerta balconera y ventana de aluminio instaladas en una vivienda"
     },
     {
-      "title": "carpinteria de hierro y automatismo ",
-      "description": "puerta corredera automatizada y puerta peatonal lacado en color negro ",
+      "title": "Carpintería de hierro y automatismo",
+      "description": "Puerta corredera automatizada y puerta peatonal lacadas en color negro.",
       "image": "/assets/trabajos/whatsapp-image-2026-12-02-at-14.30.56.jpeg",
-      "alt": "puerta corredera automatizada y puerta peatonal lacado en color negro "
+      "alt": "Puerta corredera automatizada y puerta peatonal lacadas en negro"
+    },
+    {
+      "title": "Puerta corredera motorizada",
+      "description": "Fabricación e instalación de puerta corredera metálica motorizada con cerramiento de chapa perforada.",
+      "image": "/assets/trabajos/puerta-corredera-motorizada.webp",
+      "alt": "Puerta corredera metálica motorizada instalada en una vivienda"
+    },
+    {
+      "title": "Reja de hierro para ventana",
+      "description": "Fabricación e instalación de reja metálica de seguridad a medida.",
+      "image": "/assets/trabajos/reja-hierro-ventana.webp",
+      "alt": "Reja de hierro instalada en ventana de fachada de piedra"
     }
   ]
 }
