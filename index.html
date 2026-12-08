@@ -230,7 +230,20 @@
   }
 }
 
-</style>
+
+    /* JP Cerrajeros: mostrar las fotografías completas, sin recortar esquinas */
+    .work-gallery-grid .gallery-card img,
+    .gallery-grid .gallery-card img {
+      display:block;
+      width:100%;
+      height:auto !important;
+      max-height:none !important;
+      object-fit:contain !important;
+      object-position:center !important;
+      transform:none !important;
+    }
+
+  </style>
 </head>
 <body>
 <header class="site-header">
